@@ -50,7 +50,7 @@ const copy = {
     ],
     founderKicker: "FOUNDED BY MORRIS",
     founderTitle: "Mentarix Data Studio",
-    founderBody: "把跨市場資料策略、AI 原型與可落地產品整合起來的獨立工作室。一人包辦前後端、雲端部署與資料基礎建設，6 週內把兩個產品從構想推到上線：AI 職涯平台 Seekential 與地點決策平台 Zhunatong。",
+    founderBody: "把資料策略、AI 原型與可落地產品整合起來的獨立工作室，目前已上線 Seekential 與 Zhunatong 兩個產品。",
     founderLink: "進入 Mentarix",
     numbers: [
       ["04", "生活與工作過的市場"],
@@ -127,7 +127,7 @@ const copy = {
     ],
     founderKicker: "FOUNDED BY MORRIS",
     founderTitle: "Mentarix Data Studio",
-    founderBody: "An independent studio connecting cross-market data strategy, AI prototypes, and products built for real use. Single-handedly covering front end, back end, cloud deployment and data infrastructure, I took two products from idea to public launch in six weeks: the AI career platform Seekential and the location decision platform Zhunatong.",
+    founderBody: "An independent studio connecting data strategy, AI prototypes, and products built for real use, with two live products: Seekential and Zhunatong.",
     founderLink: "Visit Mentarix",
     numbers: [
       ["04", "markets lived and worked in"],
