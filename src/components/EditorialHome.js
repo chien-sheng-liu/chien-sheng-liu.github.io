@@ -7,6 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { homeProfileData } from "@/data/homeProfileData";
 import CtaSection from "@/components/sections/CtaSection";
 import TypewriterText from "@/components/TypewriterText";
+import LiveProducts from "@/components/products/LiveProducts";
 
 const MENTARIX_URL = "https://www.mentarix-data.com/zh-TW";
 
@@ -41,7 +42,7 @@ const content = {
     atGlanceLead: "現在的位置、正在打造的事，以及能交付的證明。",
     aboutQuick: [
       ["CURRENT", "WSP Data & AI Advisory"],
-      ["FOUNDER", "Mentarix Data Studio"],
+      ["FOUNDER", "Mentarix · Seekential · 住哪通"],
       ["FOCUS", "Data Strategy · BI · LLM / RAG"],
       ["PROOF", "帶過 8 人團隊 · 25+ 專案 · 15 個市場"],
     ],
@@ -104,7 +105,7 @@ const content = {
     atGlanceLead: "Where I am now, what I am building, and the proof behind the work.",
     aboutQuick: [
       ["CURRENT", "WSP Data & AI Advisory"],
-      ["FOUNDER", "Mentarix Data Studio"],
+      ["FOUNDER", "Mentarix · Seekential · Zhunatong"],
       ["FOCUS", "Data Strategy · BI · LLM / RAG"],
       ["PROOF", "Led 8 people · 25+ projects · 15 markets"],
     ],
@@ -323,10 +324,12 @@ export default function EditorialHome({ locale = "zh" }) {
           <span>NOW / 2026</span>
           <p>{t.status}</p>
         </motion.aside>
-        <a className="jre-home-hero__scroll" href="#about">
+        <a className="jre-home-hero__scroll" href="#products">
           <span>{t.scroll}</span><i aria-hidden="true">⌄</i>
         </a>
       </section>
+
+      <LiveProducts locale={locale} />
 
       <section className="jre-benefit" id="about">
         <div className="jre-glance-panel jre-reveal">

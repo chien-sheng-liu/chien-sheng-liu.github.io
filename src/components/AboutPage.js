@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { homeProfileData } from "@/data/homeProfileData";
 import HeroTypewriter from "./HeroTypewriter";
+import { liveProductsData } from "@/data/liveProductsData";
+import "./products/founder-products.css";
 
 const MENTARIX_URL = "https://www.mentarix-data.com/zh-TW";
 
@@ -46,11 +48,11 @@ const copy = {
     storyBody: [
       "我不是從一開始就知道自己要成為什麼。軟體工程讓我學會把事情做對，資料分析讓我開始問「為什麼」，而在德國生活與研究的幾年，則讓我習慣從不同文化和市場重新理解同一個問題。",
       "回到亞洲後，我帶過 Data & AI 團隊、做過模型與平台，也走進客戶的會議室。現在最在意的，是讓策略、資料與人的日常工作真正接得起來。",
-      "我也是 Mentarix 的創辦人，把它當作獨立的 Data & AI 實驗場，持續整理跨市場方法、打造原型，並把複雜能力轉成更容易理解與使用的產品。",
+      "我也是 Mentarix Data Studio 的創辦人。工作之外，我把它當作自己的產品實驗場，一人從構想、設計、開發到上線，親手打造了 Seekential 與住哪通，把複雜的能力做成真正有人在用的產品。",
     ],
-    founderKicker: "FOUNDED BY MORRIS",
+    founderKicker: "FOUNDER · 創辦人",
     founderTitle: "Mentarix Data Studio",
-    founderBody: "把資料策略、AI 原型與可落地產品整合起來的獨立工作室，目前已上線 Seekential 與 Zhunatong 兩個產品。",
+    founderBody: "我創辦的獨立 Data & AI 工作室。一人從構想、設計、開發到上線，已推出兩個產品。",
     founderLink: "進入 Mentarix",
     numbers: [
       ["04", "生活與工作過的市場"],
@@ -123,11 +125,11 @@ const copy = {
     storyBody: [
       "I did not begin with a fixed answer for what I wanted to become. Software engineering taught me to build things right; analytics taught me to ask why. Living and studying in Germany taught me to see the same question again through another culture and market.",
       "Back in Asia, I have led data and AI teams, built models and platforms, and sat with clients in the meeting room. What matters most to me now is making strategy, data, and everyday work genuinely connect.",
-      "I am also the founder of Mentarix, an independent Data & AI studio where I document cross-market methods, build prototypes, and make complex capabilities easier to understand and use.",
+      "I am also the founder of Mentarix Data Studio. Outside my day job it is my product lab: I designed, built and launched Seekential and Zhunatong on my own, turning complex capabilities into products people actually use.",
     ],
-    founderKicker: "FOUNDED BY MORRIS",
+    founderKicker: "FOUNDER",
     founderTitle: "Mentarix Data Studio",
-    founderBody: "An independent studio connecting data strategy, AI prototypes, and products built for real use, with two live products: Seekential and Zhunatong.",
+    founderBody: "The independent Data & AI studio I founded. I designed, built and launched its two live products on my own.",
     founderLink: "Visit Mentarix",
     numbers: [
       ["04", "markets lived and worked in"],
@@ -181,6 +183,7 @@ export default function AboutPage({ locale = "zh" }) {
   const [openExperience, setOpenExperience] = useState(null);
   const profile = homeProfileData[locale];
   const t = copy[locale];
+  const liveProducts = liveProductsData[locale] || liveProductsData.zh;
   const prefix = locale === "en" ? "/en" : "";
   const openItem = openExperience === null ? null : profile.experience[openExperience];
 
@@ -281,6 +284,22 @@ export default function AboutPage({ locale = "zh" }) {
           <p>{t.founderBody}</p>
           <strong>{t.founderLink}<i aria-hidden="true">↗</i></strong>
         </a>
+        <div className="jre-founder-products jre-reveal">
+          {liveProducts.products.map((product) => (
+            <a
+              className={`jre-founder-product is-${product.id}`}
+              href={product.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              key={product.id}
+            >
+              <span className="jre-founder-product__live"><b aria-hidden="true" />{liveProducts.live}</span>
+              <strong>{product.name}</strong>
+              <small>{product.tagline}</small>
+              <span className="jre-founder-product__domain">{product.domain}<i aria-hidden="true">↗</i></span>
+            </a>
+          ))}
+        </div>
         <div className="jre-about-numbers">
           {t.numbers.map(([value, label]) => (
             <div className="jre-reveal" key={label}>

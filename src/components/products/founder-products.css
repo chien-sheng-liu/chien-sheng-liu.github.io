@@ -1,0 +1,121 @@
+/* About page: live products under the founder card */
+.jre-founder-products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.jre-founder-product {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  padding: clamp(22px, 3vw, 32px);
+  overflow: hidden;
+  border-radius: 13px 34px 13px 34px;
+  text-decoration: none;
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1), box-shadow .35s ease;
+}
+
+.jre-founder-product.is-seekential {
+  color: #fff;
+  background: linear-gradient(125deg, #14171a 40%, #3a1d2c 75%, #f05a3c 140%);
+}
+
+.jre-founder-product.is-zhunatong {
+  color: #20221f;
+  background:
+    radial-gradient(rgba(32, 34, 31, .07) 1px, transparent 1px) 0 0 / 7px 7px,
+    #f5efe5;
+  box-shadow: inset 0 0 0 1px rgba(23, 63, 56, .18);
+}
+
+.jre-founder-product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, .18);
+}
+
+.jre-founder-product:focus-visible {
+  outline: 4px solid var(--jre-blue);
+  outline-offset: 4px;
+}
+
+.jre-founder-product strong {
+  margin-top: 8px;
+  font-size: clamp(26px, 2.6vw, 36px);
+  font-weight: 850;
+  letter-spacing: -.02em;
+}
+
+.jre-founder-product.is-zhunatong strong,
+.jre-founder-product.is-zhunatong small {
+  font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+}
+
+.jre-founder-product small {
+  font-size: 15px;
+  font-weight: 700;
+  opacity: .78;
+}
+
+.jre-founder-product__live {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 7px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .14em;
+  color: #0b3b22;
+  background: #c9f5dc;
+}
+
+.jre-founder-product__live b {
+  position: relative;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #13a15a;
+}
+
+.jre-founder-product__live b::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 2px solid #13a15a;
+  border-radius: 50%;
+  animation: jre-founder-ping 1.8s cubic-bezier(.16, 1, .3, 1) infinite;
+}
+
+.jre-founder-product__domain {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.jre-founder-product__domain i {
+  font-style: normal;
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1);
+}
+
+.jre-founder-product:hover .jre-founder-product__domain i {
+  transform: translate(3px, -3px);
+}
+
+@keyframes jre-founder-ping {
+  0% { transform: scale(.6); opacity: .9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@media (max-width: 640px) {
+  .jre-founder-products { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jre-founder-product__live b::after { animation: none; }
+}
