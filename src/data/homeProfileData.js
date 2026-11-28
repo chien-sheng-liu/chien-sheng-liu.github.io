@@ -16,7 +16,7 @@ export const homeProfileData = {
     experience: [
       {
         date: "2026.08 — 現在",
-        title: "AI & Data Associate — Advisory Services",
+        title: "AI Associate",
         company: "WSP (Asia) Limited",
         logo: "/brands/wsp.svg",
         logoClass: "is-wsp",
@@ -204,7 +204,7 @@ export const homeProfileData = {
     experience: [
       {
         date: "2026.08 — Present",
-        title: "AI & Data Associate — Advisory Services",
+        title: "AI Associate",
         company: "WSP (Asia) Limited",
         logo: "/brands/wsp.svg",
         logoClass: "is-wsp",
