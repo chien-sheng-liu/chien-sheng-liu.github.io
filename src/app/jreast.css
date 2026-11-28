@@ -1038,6 +1038,9 @@ body {
   position: relative !important;
   width: 100% !important;
   height: 100% !important;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
   object-fit: contain;
   filter: none;
 }
@@ -1045,11 +1048,6 @@ body {
 .jre-experience-card__logo.is-wsp {
   padding: 23%;
   background: #fff5f1;
-}
-
-.jre-experience-card__logo.is-lalamove {
-  padding: 18%;
-  background: #fff4e8;
 }
 
 .jre-experience-card__logo.is-datarget {
@@ -2257,11 +2255,6 @@ body {
 .jre-about-job__mark img.is-wsp {
   padding: 10px 24px;
   background: #fff5f1;
-}
-
-.jre-about-job__mark img.is-lalamove {
-  padding: 15px 10px;
-  background: #fff4e8;
 }
 
 .jre-about-job__mark img.is-onead {

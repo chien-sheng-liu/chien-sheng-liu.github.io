@@ -217,7 +217,7 @@ article hr {
 }
 
 /* Diagrams */
-article img {
+.jre-article-content article img {
   display: block;
   width: 100%;
   height: auto;

@@ -29,21 +29,6 @@ export const homeProfileData = {
         tags: ["Data & AI 顧問", "策略", "香港", "中國大陸"],
       },
       {
-        date: "2026.04 — 2026.07",
-        title: "Lead — Business Intelligence",
-        company: "Lalamove",
-        logo: "/brands/lalamove.png",
-        logoClass: "is-lalamove",
-        place: "香港",
-        summary: "以生成式 AI 與進階 SQL 分析一千萬筆以上資料，主導 15 個亞太與拉丁美洲市場的轉換與營運分析，提升 30% 即時洞察交付效率。",
-        bullets: [
-          "以 GenAI LLM 與自動化工具建立企業級報表流程，減少手動瓶頸，讓即時洞察交付效率提升 30%。",
-          "運用進階 SQL 分析 1,000 萬筆以上資料，拆解使用者與司機雙邊旅程漏斗，定位轉換摩擦與流失根因。",
-          "主導 15 個 APAC 與 LATAM 市場的轉換與營運分析，向區域跨職能團隊提出資料驅動建議。",
-        ],
-        tags: ["生成式 AI 報表", "一千萬筆以上", "15 個市場", "漏斗分析"],
-      },
-      {
         date: "2024.08 — 2026.04",
         title: "Deputy Manager — Data & AI",
         company: "Datarget 創代科技",
@@ -221,21 +206,6 @@ export const homeProfileData = {
           "Translate cross-market AI and BI experience into enterprise advisory solutions and practical delivery.",
         ],
         tags: ["Data & AI Advisory", "Strategy", "Hong Kong", "Mainland China"],
-      },
-      {
-        date: "2026.04 — 2026.07",
-        title: "Lead — Business Intelligence",
-        company: "Lalamove",
-        logo: "/brands/lalamove.png",
-        logoClass: "is-lalamove",
-        place: "Hong Kong",
-        summary: "Applied GenAI and advanced SQL across 10M+ records, leading conversion and operational analytics for 15 APAC and LATAM markets and improving insight delivery by 30%.",
-        bullets: [
-          "Built enterprise reporting workflows with GenAI LLMs and automation, removing manual bottlenecks and improving real-time insight delivery by 30%.",
-          "Used advanced SQL across 10M+ records to analyze user and driver funnels, locate conversion friction, and identify root causes of churn.",
-          "Led conversion and operational analytics across 15 APAC and LATAM markets, delivering data-backed recommendations to regional cross-functional teams.",
-        ],
-        tags: ["GenAI reporting", "10M+ rows", "15 markets", "Funnel analytics"],
       },
       {
         date: "2024.08 — 2026.04",
