@@ -7,6 +7,7 @@ import { AnimatePresence } from "framer-motion";
 import { getProjectData } from "@/data/projectData";
 import ProjectDetailModal from "./ProjectDetailModal";
 import HeroTypewriter from "./HeroTypewriter";
+import LiveProducts from "./products/LiveProducts";
 
 const heroImages = [
   "/media/selected-work/logistics-editorial.webp",
@@ -113,6 +114,8 @@ export default function ProjectsPage({ locale = "zh" }) {
           <span>{t.marquee}</span>
         </div>
       </div>
+
+      <LiveProducts locale={locale} />
 
       <section className="jre-featured-cases">
         <header className={`jre-section-title jre-section-title--light jre-reveal ${locale === "zh" ? "jre-section-title--zh" : ""}`}>

@@ -1,0 +1,158 @@
+/**
+ * Bilingual content for the live products Morris built and launched
+ * through Mentarix Data Studio. Demo copy is illustrative only.
+ */
+
+const productMeta = {
+  seekential: {
+    id: "seekential",
+    url: "https://seekential.com/",
+    domain: "seekential.com",
+    logo: "/brands/seekential.png",
+    logoWidth: 480,
+    logoHeight: 125,
+  },
+  zhunatong: {
+    id: "zhunatong",
+    url: "https://zhunatong.com/",
+    domain: "zhunatong.com",
+    logo: "/brands/zhunatong.svg",
+    logoWidth: 64,
+    logoHeight: 64,
+  },
+};
+
+export const liveProductsData = {
+  zh: {
+    eyebrow: "FOUNDER · MENTARIX DATA STUDIO",
+    titleEn: "Built & Shipped",
+    titleLines: ["親手打造，", "已經上線。"],
+    lead: "工作之外，我創辦了 Mentarix Data Studio。從構想、設計、開發到雲端部署一人完成，6 週把兩個產品推上線，交到真實使用者手上。",
+    stats: [
+      ["02", "個產品已上線"],
+      ["06", "週，從構想到上線"],
+      ["01", "人包辦前端到雲端"],
+    ],
+    ticker: ["SEEKENTIAL", "住哪通", "LIVE NOW", "BUILT BY MORRIS"],
+    live: "LIVE",
+    demoNote: "示意動畫",
+    visit: "前往",
+    products: [
+      {
+        ...productMeta.seekential,
+        name: "Seekential",
+        tagline: "說清楚你是誰",
+        description: "AI 職涯平台：找方向、把真實經歷整理成對準職缺的履歷，再一路練到面試。每一句都只來自你提供的事實。",
+        features: ["職缺匹配分析", "履歷改寫建議", "即時模擬面試"],
+        demo: {
+          beforeLabel: "原本寫的",
+          beforeLine: "負責每月資料報表。",
+          questions: ["給誰看？", "改變了什麼？", "怎麼證明？"],
+          afterLabel: "問清楚之後",
+          segments: [
+            ["為", false],
+            ["營運主管", true],
+            ["整理每月報表，把", false],
+            ["人工彙整", true],
+            ["改成自動化流程，讓決策會議", false],
+            ["提前一週", true],
+            ["拿到數字。", false],
+          ],
+          scoreLabel: "職缺契合度",
+          score: 86,
+          chips: ["核心優勢", "能力缺口", "面試追問"],
+          footer: "每一句，都對得回來源",
+        },
+      },
+      {
+        ...productMeta.zhunatong,
+        name: "住哪通",
+        tagline: "看懂真正的生活成本",
+        description: "給家庭的住址決策工具：把兩個地址的房租、每位家人的通勤、生活機能與災害風險，換算成同一套看得懂的數字。",
+        features: ["全家通勤試算", "生活機能比較", "災害圖資"],
+        demo: {
+          masthead: "住址研究特刊",
+          office: "公司",
+          school: "學校",
+          rentLabel: "每月房租",
+          commuteLabel: "全家每月通勤",
+          hourUnit: "小時",
+          homes: [
+            { name: "A 宅", rent: 30000, hours: 60.7 },
+            { name: "B 宅", rent: 36500, hours: 31.1 },
+          ],
+          rentNote: "A 房租便宜 6,500",
+          verdictLead: "算進全家通勤時間，",
+          verdict: "A 每月其實貴 2,380",
+        },
+      },
+    ],
+  },
+  en: {
+    eyebrow: "FOUNDER · MENTARIX DATA STUDIO",
+    titleEn: "Built & Shipped",
+    titleLines: ["Built by hand.", "Live today."],
+    lead: "Outside my day job, I founded Mentarix Data Studio. I took two products from idea to public launch in six weeks, covering design, engineering and cloud deployment on my own.",
+    stats: [
+      ["02", "products live"],
+      ["06", "weeks from idea to launch"],
+      ["01", "builder, front end to cloud"],
+    ],
+    ticker: ["SEEKENTIAL", "ZHUNATONG", "LIVE NOW", "BUILT BY MORRIS"],
+    live: "LIVE",
+    demoNote: "Illustrative demo",
+    visit: "Visit",
+    products: [
+      {
+        ...productMeta.seekential,
+        name: "Seekential",
+        tagline: "Say clearly who you are.",
+        description: "An AI career platform that helps people find a direction, turn real experience into a resume aimed at a specific job, and practise for the interview. Every line comes only from facts the user provides.",
+        features: ["Job-fit analysis", "Resume rewrites", "Live mock interviews"],
+        siteNote: "Site in Traditional Chinese",
+        demo: {
+          beforeLabel: "What you wrote",
+          beforeLine: "Ran the monthly data reports.",
+          questions: ["For whom?", "What changed?", "How do you know?"],
+          afterLabel: "After the questions",
+          segments: [
+            ["Automated monthly reporting for ", false],
+            ["operations leads", true],
+            [", replacing ", false],
+            ["manual consolidation", true],
+            [" so decision meetings got numbers ", false],
+            ["a week earlier", true],
+            [".", false],
+          ],
+          scoreLabel: "Job match",
+          score: 86,
+          chips: ["Core strengths", "Skill gaps", "Interview follow-ups"],
+          footer: "Every line traces back to a source",
+        },
+      },
+      {
+        ...productMeta.zhunatong,
+        name: "Zhunatong",
+        tagline: "See the real cost of living.",
+        description: "A home-decision tool for families in northern Taiwan. It compares two addresses across rent, each family member's commute, nearby amenities and hazard risk, with every number traceable to its source.",
+        features: ["Family commute costs", "Amenity comparison", "Hazard maps"],
+        siteNote: "Site in Traditional Chinese",
+        demo: {
+          masthead: "Address Research Edition",
+          office: "Office",
+          school: "School",
+          rentLabel: "Monthly rent",
+          commuteLabel: "Family commute / month",
+          hourUnit: "hrs",
+          homes: [
+            { name: "Home A", rent: 30000, hours: 60.7 },
+            { name: "Home B", rent: 36500, hours: 31.1 },
+          ],
+          rentNote: "A is 6,500 cheaper in rent",
+          verdictLead: "Count the family's commute time and",
+          verdict: "A actually costs 2,380 more a month",
+        },
+      },
+    ],
+  },
+};
